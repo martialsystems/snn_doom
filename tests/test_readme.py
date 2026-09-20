@@ -50,6 +50,10 @@ def test_readme_and_docs_prose() -> None:
     assert "six keys" in readme
     method = (REPO / "docs" / "methodology.md").read_text(encoding="utf-8")
     assert "10.1016/j.cell.2026.08.015" in method
+    assert "No AI tool is an author" in method
+    assert "10.5281" not in method
+    assert "889524b" in method
+    assert "swh:1:snp:bf11a8da456404e19479dd51550e55d0e7b28425" in method
     assert "7,217" in method
     assert "127-bit" in method
     assert "ray_parity.json" in method

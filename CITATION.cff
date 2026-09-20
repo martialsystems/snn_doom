@@ -1,13 +1,17 @@
 cff-version: 1.2.0
 title: snn_doom
-message: If you use this locked split, cite the science-lock commit.
+message: If you use this locked split, cite commit 889524b. There is no DOI yet.
 type: software
 authors:
   - name: Martial Systems LLC
 license: MIT
 repository-code: https://github.com/martialsystems/snn_doom
-url: https://gist.github.com/martialsystems/12835f747d6360781f3cc7f91f243178
+url: https://github.com/martialsystems/snn_doom/tree/889524b
 abstract: >
   7973 LIF under an 8000 cap run a toy Doom tick. Remap / stitch, not a brain model.
-version: "0.1.0"
+version: "889524b"
 date-released: "2026-09-19"
+identifiers:
+  - type: swh
+    value: "swh:1:snp:bf11a8da456404e19479dd51550e55d0e7b28425"
+    description: Software Heritage snapshot of martialsystems/snn_doom
