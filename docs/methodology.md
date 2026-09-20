@@ -146,3 +146,9 @@ One discrete equation. Two autodiff stories. Do not mix them in `run_demo.py`.
 ## v1
 
 7,973 LIF units. SETTLE 29 (7,598 LIF steps/tick). 16×18 VIEW, stationary second sprite at (2,2), 3-bit ammo, 2-bit HP, pickup at (3,6). Teacher-matched pose, enemy, distances, frames, and center-column hitscan on the five-pose tape plus four extra ticks, and on 32 held-fwd ticks. Fire: spawn miss, posed kill. Held-fire corridor does not leak a kill. Contact decrements HP; HP 0 is sticky dead. Door: closed blocks, toggle opens a pass, toggle closes a block (`logs/tick_tape.json`). SETTLE 24 stays off until that held-fwd tape is green. Every named module has a freeze hash in `checkpoints/freeze_manifest.json`. Pixel L1 stays a metric. `scale_166k.py` still dies unless extra units have a named job. That file does not exist.
+
+## Sources (2026-09-20)
+
+This machine is a remap: cell types are not features. The published male CNS map named in the public story is Berg et al. (2026). Record checked on Crossref, 2026-09-20.
+
+Berg, S., Beckett, I. R., Costa, M., Schlegel, P., Januszewski, M., Marin, E. C., Nern, A., et al. (2026). Sexual dimorphism in the complete Drosophila male central nervous system connectome. Cell, 189(18), 5504-5526.e15. https://doi.org/10.1016/j.cell.2026.08.015

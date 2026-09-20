@@ -49,6 +49,7 @@ def test_readme_and_docs_prose() -> None:
     assert "HOST_DEAD" in readme
     assert "six keys" in readme
     method = (REPO / "docs" / "methodology.md").read_text(encoding="utf-8")
+    assert "10.1016/j.cell.2026.08.015" in method
     assert "7,217" in method
     assert "127-bit" in method
     assert "ray_parity.json" in method
