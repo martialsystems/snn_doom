@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "A spiking net that is a tiny Doom engine"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = { text = "LicenseRef-MITNC-1.0" }
 authors = [{ name = "Martial Systems LLC" }]
 dependencies = [
   "numpy>=1.26",
