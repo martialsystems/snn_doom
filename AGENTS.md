@@ -1,6 +1,6 @@
 # Agent notes: snn_doom
 
-MIT. GraphForge pin in `doomforge/`: teacher suite before bake-off; module i frozen before train i+1; demo host surface; 166k refused until RAY distances lock. Verify-before-done is the evidence backend and the finish gate, not the process. Call `doomforge.gate.require_*` on those edges. Do not bake-off before teacher tests. Do not train FRAME_READOUT before a RAY freeze. Do not start a 166k init to see.
+MITNC-1.0. GraphForge pin in `doomforge/`: teacher suite before bake-off; module i frozen before train i+1; demo host surface; 166k refused until RAY distances lock. Verify-before-done is the evidence backend and the finish gate, not the process. Call `doomforge.gate.require_*` on those edges. Do not bake-off before teacher tests. Do not train FRAME_READOUT before a RAY freeze. Do not start a 166k init to see.
 
 The teacher is the spec. The demo path must not call `teacher.tick`, `cast_ray`, `apply_move`, `apply_enemy`, or `paint_frame`. Host: inject bits, step LIF, decode pixels, display, log.
 

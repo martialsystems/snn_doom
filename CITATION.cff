@@ -4,7 +4,7 @@ message: If you use this locked split, cite commit 889524b. There is no DOI yet.
 type: software
 authors:
   - name: Martial Systems LLC
-license: MIT
+license-url: "https://github.com/martialsystems/snn_doom/blob/main/LICENSE"
 repository-code: https://github.com/martialsystems/snn_doom
 url: https://github.com/martialsystems/snn_doom/tree/889524b
 abstract: >
